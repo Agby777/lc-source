@@ -325,6 +325,35 @@
           "localizedDescription": "WCLab 2.0.5"
         }
       ]
+    },
+    {
+      "name": "AvPlay",
+      "bundleIdentifier": "com.javdb.avplay2",
+      "developerName": "AvPlay",
+      "subtitle": "在线视频播放器",
+      "localizedDescription": "官网 javrocket.top 官方包。",
+      "iconURL": "https://www.javrocket.top/favicon.ico",
+      "tintColor": "E86A92",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "2.3.4",
+      "versionDate": "2026-12-19T00:00:00Z",
+      "versionDescription": "AvPlay 2.3.4",
+      "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa",
+      "size": 23481705,
+      "versions": [
+        {
+          "version": "2.3.4",
+          "date": "2026-12-19T00:00:00Z",
+          "size": 23481705,
+          "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa",
+          "localizedDescription": "AvPlay 2.3.4"
+        }
+      ]
     }
   ],
   "news": []
