@@ -1,0 +1,215 @@
+{
+  "name": "MS 专属源",
+  "identifier": "ms.personal.source",
+  "subtitle": "主人盯的开源项目最新版",
+  "description": "由 MS 维护，链接均为各项目官方 GitHub Release。",
+  "iconURL": "https://github.com/Agby777.png",
+  "website": "https://github.com/Agby777",
+  "tintColor": "E86A92",
+  "apps": [
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "subtitle": "通话录音提示音静音",
+      "localizedDescription": "通话录音提示音静音。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/LinkPass888.png",
+      "tintColor": "E86A92",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "3.0.8",
+      "versionDate": "2026-12-15T01:37:36Z",
+      "versionDescription": "AirBeep 3.0.8",
+      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+      "size": 255858,
+      "versions": [
+        {
+          "version": "3.0.8",
+          "date": "2026-12-15T01:37:36Z",
+          "size": 255858,
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "localizedDescription": "AirBeep 3.0.8"
+        }
+      ]
+    },
+    {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "developerName": "soci-art",
+      "subtitle": "冻结开屏广告缓存",
+      "localizedDescription": "冻结开屏广告缓存。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/soci-art.png",
+      "tintColor": "E86A92",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "0.4.5",
+      "versionDate": "2026-12-24T11:53:29Z",
+      "versionDescription": "LaunchShield 0.4.5",
+      "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.5/LaunchShield-0.4.5-unsigned.ipa",
+      "size": 3340995,
+      "versions": [
+        {
+          "version": "0.4.5",
+          "date": "2026-12-24T11:53:29Z",
+          "size": 3340995,
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.5/LaunchShield-0.4.5-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.5"
+        }
+      ]
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "文件与缓存管理",
+      "localizedDescription": "文件与缓存管理。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/kolbicz.png",
+      "tintColor": "E86A92",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "0.9.95",
+      "versionDate": "2026-12-28T20:18:21Z",
+      "versionDescription": "WQ Files 0.9.95",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+      "size": 4448155,
+      "versions": [
+        {
+          "version": "0.9.95",
+          "date": "2026-12-28T20:18:21Z",
+          "size": 4448155,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "localizedDescription": "WQ Files 0.9.95"
+        }
+      ]
+    },
+    {
+      "name": "Cloudn",
+      "bundleIdentifier": "com.mengangs.Cloudn",
+      "developerName": "mengangs",
+      "subtitle": "网盘客户端",
+      "localizedDescription": "网盘客户端。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/mengangs.png",
+      "tintColor": "E86A92",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "1.4.2",
+      "versionDate": "2026-11-14T07:41:19Z",
+      "versionDescription": "Cloudn 1.4.2",
+      "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+      "size": 9034290,
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-11-14T07:41:19Z",
+          "size": 9034290,
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+          "localizedDescription": "Cloudn 1.4.2"
+        }
+      ]
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "短剧客户端",
+      "localizedDescription": "短剧客户端。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/zxsos.png",
+      "tintColor": "E86A92",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "3.10.3",
+      "versionDate": "2026-12-30T04:39:35Z",
+      "versionDescription": "HGhubX 3.10.3",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
+      "size": 21896695,
+      "versions": [
+        {
+          "version": "3.10.3",
+          "date": "2026-12-30T04:39:35Z",
+          "size": 21896695,
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
+          "localizedDescription": "HGhubX 3.10.3"
+        }
+      ]
+    },
+    {
+      "name": "piko",
+      "bundleIdentifier": "dev.piko.pikpak.ios",
+      "developerName": "NihilDigit",
+      "subtitle": "PikPak 客户端",
+      "localizedDescription": "PikPak 客户端。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/NihilDigit.png",
+      "tintColor": "E86A92",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "1.8.0",
+      "versionDate": "2026-12-21T18:39:59Z",
+      "versionDescription": "piko 1.8.0",
+      "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.8.0/piko-ios-arm64-1.8.0.ipa",
+      "size": 76612813,
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-21T18:39:59Z",
+          "size": 76612813,
+          "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.8.0/piko-ios-arm64-1.8.0.ipa",
+          "localizedDescription": "piko 1.8.0"
+        }
+      ]
+    },
+    {
+      "name": "小果影视",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "影视客户端",
+      "localizedDescription": "影视客户端。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/Xanerix.png",
+      "tintColor": "E86A92",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "2.0.6",
+      "versionDate": "2026-12-02T03:56:28Z",
+      "versionDescription": "小果影视 2.0.6",
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+      "size": 49682434,
+      "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-02T03:56:28Z",
+          "size": 49682434,
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+          "localizedDescription": "小果影视 2.0.6"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
