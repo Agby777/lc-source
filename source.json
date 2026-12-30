@@ -383,6 +383,35 @@
           "localizedDescription": "JavDB 1.9.47"
         }
       ]
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "定位模拟",
+      "localizedDescription": "官方 GitHub Release 包。",
+      "iconURL": "https://github.com/copymuse.png",
+      "tintColor": "E86A92",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "1.1.0",
+      "versionDate": "2026-12-10T12:30:22Z",
+      "versionDescription": "iReloc 1.1.0",
+      "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+      "size": 6845016,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-10T12:30:22Z",
+          "size": 6845016,
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "localizedDescription": "iReloc 1.1.0"
+        }
+      ]
     }
   ],
   "news": []
