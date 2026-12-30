@@ -23,7 +23,7 @@
       },
       "version": "3.0.8",
       "versionDate": "2026-12-15T01:37:36Z",
-      "versionDescription": "修复：提示音文件缺失时静音不再失败，iOS 27 上 StopDisclosure.caf 缺失或被换成目录时跳过读不到的可选文件，不再回滚。\n变更：恢复 iCloud 云盘提示\n签名不一致提醒改为安装后首次打开只弹一次\n锁定弹窗标题统一为「锁定缓存」。",
+      "versionDescription": "修复：提示音文件缺失时静音不再失败，iOS 27 上 StopDisclosure.caf 缺失或被换成目录时跳过读不到的可选文件，不再回滚。\n\n变更：恢复 iCloud 云盘提示\n\n签名不一致提醒改为安装后首次打开只弹一次\n\n锁定弹窗标题统一为「锁定缓存」。",
       "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
       "size": 255858,
       "versions": [
@@ -32,7 +32,7 @@
           "date": "2026-12-15T01:37:36Z",
           "size": 255858,
           "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
-          "localizedDescription": "修复：提示音文件缺失时静音不再失败，iOS 27 上 StopDisclosure.caf 缺失或被换成目录时跳过读不到的可选文件，不再回滚。\n变更：恢复 iCloud 云盘提示\n签名不一致提醒改为安装后首次打开只弹一次\n锁定弹窗标题统一为「锁定缓存」。"
+          "localizedDescription": "修复：提示音文件缺失时静音不再失败，iOS 27 上 StopDisclosure.caf 缺失或被换成目录时跳过读不到的可选文件，不再回滚。\n\n变更：恢复 iCloud 云盘提示\n\n签名不一致提醒改为安装后首次打开只弹一次\n\n锁定弹窗标题统一为「锁定缓存」。"
         }
       ]
     },
@@ -52,7 +52,7 @@
       },
       "version": "0.4.5",
       "versionDate": "2026-12-24T11:53:29Z",
-      "versionDescription": "补上 iOS 27.3 的 .csstore 版式，27.3 上应用名和容器映射恢复\n容器查找失败加 30 秒负缓存，不再反复重扫\n读不到的容器 metadata 直接跳过，不再刷大量报错\n修复刷新/扫描内存涨到 5.8 GiB 被系统杀掉的问题。",
+      "versionDescription": "补上 iOS 27.3 的 .csstore 版式，27.3 上应用名和容器映射恢复\n\n容器查找失败加 30 秒负缓存，不再反复重扫\n\n读不到的容器 metadata 直接跳过，不再刷大量报错\n\n修复刷新/扫描内存涨到 5.8 GiB 被系统杀掉的问题。",
       "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.5/LaunchShield-0.4.5-unsigned.ipa",
       "size": 3340995,
       "versions": [
@@ -61,7 +61,7 @@
           "date": "2026-12-24T11:53:29Z",
           "size": 3340995,
           "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.5/LaunchShield-0.4.5-unsigned.ipa",
-          "localizedDescription": "补上 iOS 27.3 的 .csstore 版式，27.3 上应用名和容器映射恢复\n容器查找失败加 30 秒负缓存，不再反复重扫\n读不到的容器 metadata 直接跳过，不再刷大量报错\n修复刷新/扫描内存涨到 5.8 GiB 被系统杀掉的问题。"
+          "localizedDescription": "补上 iOS 27.3 的 .csstore 版式，27.3 上应用名和容器映射恢复\n\n容器查找失败加 30 秒负缓存，不再反复重扫\n\n读不到的容器 metadata 直接跳过，不再刷大量报错\n\n修复刷新/扫描内存涨到 5.8 GiB 被系统杀掉的问题。"
         }
       ]
     },
@@ -81,7 +81,7 @@
       },
       "version": "0.9.95",
       "versionDate": "2026-12-28T20:18:21Z",
-      "versionDescription": "新增：缓存清理可设最小体积，隐藏可清理量小的应用（1/10/50/100/500 MB 档，默认关）。\n改进：收藏跟随应用，重装或更新换了文件夹也能打开，更新后先打开一次 WQ Files 让旧收藏认领应用\n被应用自己锁了权限的文件，「无访问权限」提示新增按钮，补上所需权限直接打开（root 文件除外，事后不还原权限）。",
+      "versionDescription": "新增：缓存清理可设最小体积，隐藏可清理量小的应用（1/10/50/100/500 MB 档，默认关）。\n\n改进：收藏跟随应用，重装或更新换了文件夹也能打开，更新后先打开一次 WQ Files 让旧收藏认领应用\n\n被应用自己锁了权限的文件，「无访问权限」提示新增按钮，补上所需权限直接打开（root 文件除外，事后不还原权限）。",
       "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
       "size": 4448155,
       "versions": [
@@ -90,7 +90,7 @@
           "date": "2026-12-28T20:18:21Z",
           "size": 4448155,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
-          "localizedDescription": "新增：缓存清理可设最小体积，隐藏可清理量小的应用（1/10/50/100/500 MB 档，默认关）。\n改进：收藏跟随应用，重装或更新换了文件夹也能打开，更新后先打开一次 WQ Files 让旧收藏认领应用\n被应用自己锁了权限的文件，「无访问权限」提示新增按钮，补上所需权限直接打开（root 文件除外，事后不还原权限）。"
+          "localizedDescription": "新增：缓存清理可设最小体积，隐藏可清理量小的应用（1/10/50/100/500 MB 档，默认关）。\n\n改进：收藏跟随应用，重装或更新换了文件夹也能打开，更新后先打开一次 WQ Files 让旧收藏认领应用\n\n被应用自己锁了权限的文件，「无访问权限」提示新增按钮，补上所需权限直接打开（root 文件除外，事后不还原权限）。"
         }
       ]
     },
@@ -110,7 +110,7 @@
       },
       "version": "1.4.2",
       "versionDate": "2026-11-14T07:41:19Z",
-      "versionDescription": "新增 SideStore / AltStore 软件源支持，可在设置里一键添加或复制源地址\n修复 Instagram 网页登录点「完成」卡住\n加强下载与解析防重入，优化各网盘/视频解析、列表滚动、实时活动与无障碍体验。",
+      "versionDescription": "新增 SideStore / AltStore 软件源支持，可在设置里一键添加或复制源地址\n\n修复 Instagram 网页登录点「完成」卡住\n\n加强下载与解析防重入，优化各网盘/视频解析、列表滚动、实时活动与无障碍体验。",
       "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
       "size": 9034290,
       "versions": [
@@ -119,7 +119,7 @@
           "date": "2026-11-14T07:41:19Z",
           "size": 9034290,
           "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
-          "localizedDescription": "新增 SideStore / AltStore 软件源支持，可在设置里一键添加或复制源地址\n修复 Instagram 网页登录点「完成」卡住\n加强下载与解析防重入，优化各网盘/视频解析、列表滚动、实时活动与无障碍体验。"
+          "localizedDescription": "新增 SideStore / AltStore 软件源支持，可在设置里一键添加或复制源地址\n\n修复 Instagram 网页登录点「完成」卡住\n\n加强下载与解析防重入，优化各网盘/视频解析、列表滚动、实时活动与无障碍体验。"
         }
       ]
     },
@@ -139,7 +139,7 @@
       },
       "version": "3.10.4",
       "versionDate": "2026-12-30T12:02:29Z",
-      "versionDescription": "小幅性能与界面更新：视频源切换加速、冷启动与切源静默预热，首页/分类跨源列表秒开缓存\n修复窄屏设置页下拉挤压变形、错误恢复按钮网格空槽与「我的」页入口留白问题。",
+      "versionDescription": "小幅性能与界面更新：视频源切换加速、冷启动与切源静默预热，首页/分类跨源列表秒开缓存\n\n修复窄屏设置页下拉挤压变形、错误恢复按钮网格空槽与「我的」页入口留白问题。",
       "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
       "size": 21911095,
       "versions": [
@@ -148,7 +148,7 @@
           "date": "2026-12-30T12:02:29Z",
           "size": 21911095,
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
-          "localizedDescription": "小幅性能与界面更新：视频源切换加速、冷启动与切源静默预热，首页/分类跨源列表秒开缓存\n修复窄屏设置页下拉挤压变形、错误恢复按钮网格空槽与「我的」页入口留白问题。"
+          "localizedDescription": "小幅性能与界面更新：视频源切换加速、冷启动与切源静默预热，首页/分类跨源列表秒开缓存\n\n修复窄屏设置页下拉挤压变形、错误恢复按钮网格空槽与「我的」页入口留白问题。"
         }
       ]
     },
@@ -168,7 +168,7 @@
       },
       "version": "1.8.0",
       "versionDate": "2026-12-21T18:39:59Z",
-      "versionDescription": "新增在线字幕检索、挂载与时间偏移，统一字幕校准面板（锚点校准、帧率补偿、音频自动对齐、导出/保存回网盘、跨设备同步）\niOS 新增 VLC 兼容播放，改善部分封装编码播不了\n桌面/Android 支持自定义字幕字体与「覆盖 ASS 样式」开关\n新增 macOS Intel 包\n修复首次登录闪退、Mali 机型硬解黑屏，下载中断自动退避重试。",
+      "versionDescription": "新增在线字幕检索、挂载与时间偏移，统一字幕校准面板（锚点校准、帧率补偿、音频自动对齐、导出/保存回网盘、跨设备同步）\n\niOS 新增 VLC 兼容播放，改善部分封装编码播不了\n\n桌面/Android 支持自定义字幕字体与「覆盖 ASS 样式」开关\n\n新增 macOS Intel 包\n\n修复首次登录闪退、Mali 机型硬解黑屏，下载中断自动退避重试。",
       "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.8.0/piko-ios-arm64-1.8.0.ipa",
       "size": 76612813,
       "versions": [
@@ -177,7 +177,7 @@
           "date": "2026-12-21T18:39:59Z",
           "size": 76612813,
           "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.8.0/piko-ios-arm64-1.8.0.ipa",
-          "localizedDescription": "新增在线字幕检索、挂载与时间偏移，统一字幕校准面板（锚点校准、帧率补偿、音频自动对齐、导出/保存回网盘、跨设备同步）\niOS 新增 VLC 兼容播放，改善部分封装编码播不了\n桌面/Android 支持自定义字幕字体与「覆盖 ASS 样式」开关\n新增 macOS Intel 包\n修复首次登录闪退、Mali 机型硬解黑屏，下载中断自动退避重试。"
+          "localizedDescription": "新增在线字幕检索、挂载与时间偏移，统一字幕校准面板（锚点校准、帧率补偿、音频自动对齐、导出/保存回网盘、跨设备同步）\n\niOS 新增 VLC 兼容播放，改善部分封装编码播不了\n\n桌面/Android 支持自定义字幕字体与「覆盖 ASS 样式」开关\n\n新增 macOS Intel 包\n\n修复首次登录闪退、Mali 机型硬解黑屏，下载中断自动退避重试。"
         }
       ]
     },
@@ -197,7 +197,7 @@
       },
       "version": "2.0.6",
       "versionDate": "2026-12-02T03:56:28Z",
-      "versionDescription": "修复 Android ExoPlayer 播放自动息屏、误判纯音频不回退 mpv、软解竖屏绿边\n英文界面新增「翻译站源内容」开关（ML Kit 设备端翻译），iOS 最低版本升至 15.5\n修复英文界面多处空格问题。",
+      "versionDescription": "修复 Android ExoPlayer 播放自动息屏、误判纯音频不回退 mpv、软解竖屏绿边\n\n英文界面新增「翻译站源内容」开关（ML Kit 设备端翻译），iOS 最低版本升至 15.5\n\n修复英文界面多处空格问题。",
       "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
       "size": 49682434,
       "versions": [
@@ -206,7 +206,7 @@
           "date": "2026-12-02T03:56:28Z",
           "size": 49682434,
           "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
-          "localizedDescription": "修复 Android ExoPlayer 播放自动息屏、误判纯音频不回退 mpv、软解竖屏绿边\n英文界面新增「翻译站源内容」开关（ML Kit 设备端翻译），iOS 最低版本升至 15.5\n修复英文界面多处空格问题。"
+          "localizedDescription": "修复 Android ExoPlayer 播放自动息屏、误判纯音频不回退 mpv、软解竖屏绿边\n\n英文界面新增「翻译站源内容」开关（ML Kit 设备端翻译），iOS 最低版本升至 15.5\n\n修复英文界面多处空格问题。"
         }
       ]
     },
@@ -255,7 +255,7 @@
       },
       "version": "0.19.1",
       "versionDate": "2026-12-29T12:39:21Z",
-      "versionDescription": "改进：Web 验证窗口提示页面是否就绪并区分需登录/被拒绝/请求过频，断线尝试恢复画面\n慢验证页给更多时间，验证后可在原页重试且保留搜索结果与翻页位置\n同站连续浏览减少重复加载与重复请求。\n修复：多页同时加载或翻页时会话失效、加载封面清除同站登录状态、正常页面误判需验证。",
+      "versionDescription": "改进：Web 验证窗口提示页面是否就绪并区分需登录/被拒绝/请求过频，断线尝试恢复画面\n\n慢验证页给更多时间，验证后可在原页重试且保留搜索结果与翻页位置\n\n同站连续浏览减少重复加载与重复请求。\n\n修复：多页同时加载或翻页时会话失效、加载封面清除同站登录状态、正常页面误判需验证。",
       "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
       "size": 22183600,
       "versions": [
@@ -264,7 +264,7 @@
           "date": "2026-12-29T12:39:21Z",
           "size": 22183600,
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
-          "localizedDescription": "改进：Web 验证窗口提示页面是否就绪并区分需登录/被拒绝/请求过频，断线尝试恢复画面\n慢验证页给更多时间，验证后可在原页重试且保留搜索结果与翻页位置\n同站连续浏览减少重复加载与重复请求。\n修复：多页同时加载或翻页时会话失效、加载封面清除同站登录状态、正常页面误判需验证。"
+          "localizedDescription": "改进：Web 验证窗口提示页面是否就绪并区分需登录/被拒绝/请求过频，断线尝试恢复画面\n\n慢验证页给更多时间，验证后可在原页重试且保留搜索结果与翻页位置\n\n同站连续浏览减少重复加载与重复请求。\n\n修复：多页同时加载或翻页时会话失效、加载封面清除同站登录状态、正常页面误判需验证。"
         }
       ]
     },
@@ -284,7 +284,7 @@
       },
       "version": "2.3.5",
       "versionDate": "2026-11-23T15:22:43Z",
-      "versionDescription": "稳定性修复：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退与 iPadOS 全屏/专业模式导航栏异常\nTestFlight 支持切换下载 Apple TV 等多平台测试包，修复大型/多变体游戏误报校验失败\n设置开放自定义全部 177 个商店地区（搜索、勾选、拖拽排序）\n修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与批量导入被打断。",
+      "versionDescription": "稳定性修复：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退与 iPadOS 全屏/专业模式导航栏异常\n\nTestFlight 支持切换下载 Apple TV 等多平台测试包，修复大型/多变体游戏误报校验失败\n\n设置开放自定义全部 177 个商店地区（搜索、勾选、拖拽排序）\n\n修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与批量导入被打断。",
       "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
       "size": 50052300,
       "versions": [
@@ -293,7 +293,7 @@
           "date": "2026-11-23T15:22:43Z",
           "size": 50052300,
           "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-          "localizedDescription": "稳定性修复：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退与 iPadOS 全屏/专业模式导航栏异常\nTestFlight 支持切换下载 Apple TV 等多平台测试包，修复大型/多变体游戏误报校验失败\n设置开放自定义全部 177 个商店地区（搜索、勾选、拖拽排序）\n修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与批量导入被打断。"
+          "localizedDescription": "稳定性修复：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退与 iPadOS 全屏/专业模式导航栏异常\n\nTestFlight 支持切换下载 Apple TV 等多平台测试包，修复大型/多变体游戏误报校验失败\n\n设置开放自定义全部 177 个商店地区（搜索、勾选、拖拽排序）\n\n修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与批量导入被打断。"
         }
       ]
     },
@@ -371,7 +371,7 @@
       },
       "version": "1.9.47",
       "versionDate": "2026-12-28T07:55:00Z",
-      "versionDescription": "TOP250 新增「VR」和「LTX破解」分类\n影片列表新增「含LTX磁链」标识\n新增磁链提交与「我的磁链提交」审核记录\n详情页新增「想看破解版」按钮和「我的-求LTX破解」，资源上线有红点通知\n短评里的番号可点击跳转搜索，磁链/ED2K 可点击复制或打开\n多页面顶部补快捷搜索入口\n支付订单、性能与内存优化及 Bug 修复。",
+      "versionDescription": "TOP250 新增「VR」和「LTX破解」分类\n\n影片列表新增「含LTX磁链」标识\n\n新增磁链提交与「我的磁链提交」审核记录\n\n详情页新增「想看破解版」按钮和「我的-求LTX破解」，资源上线有红点通知\n\n短评里的番号可点击跳转搜索，磁链/ED2K 可点击复制或打开\n\n多页面顶部补快捷搜索入口\n\n支付订单、性能与内存优化及 Bug 修复。",
       "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
       "size": 14786667,
       "versions": [
@@ -380,7 +380,7 @@
           "date": "2026-12-28T07:55:00Z",
           "size": 14786667,
           "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
-          "localizedDescription": "TOP250 新增「VR」和「LTX破解」分类\n影片列表新增「含LTX磁链」标识\n新增磁链提交与「我的磁链提交」审核记录\n详情页新增「想看破解版」按钮和「我的-求LTX破解」，资源上线有红点通知\n短评里的番号可点击跳转搜索，磁链/ED2K 可点击复制或打开\n多页面顶部补快捷搜索入口\n支付订单、性能与内存优化及 Bug 修复。"
+          "localizedDescription": "TOP250 新增「VR」和「LTX破解」分类\n\n影片列表新增「含LTX磁链」标识\n\n新增磁链提交与「我的磁链提交」审核记录\n\n详情页新增「想看破解版」按钮和「我的-求LTX破解」，资源上线有红点通知\n\n短评里的番号可点击跳转搜索，磁链/ED2K 可点击复制或打开\n\n多页面顶部补快捷搜索入口\n\n支付订单、性能与内存优化及 Bug 修复。"
         }
       ]
     },
@@ -400,7 +400,7 @@
       },
       "version": "1.1.0",
       "versionDate": "2026-12-10T12:30:22Z",
-      "versionDescription": "新增反倒卖声明与免责说明\n修复 IPA 内明文 MFi-v3 凭证暴露，改加密内嵌保护\n全界面 UI/UX 打磨\n防回弹与后台保活增强：消除实时更新与软重连的空窗、远距离高权威 NMEA 输出、平滑微漂移、后台活动授权守卫、扩充 gs-loc 防回弹规则\n6 种语言文案润色，画中画刷新浮层加设置导航提示。",
+      "versionDescription": "新增反倒卖声明与免责说明\n\n修复 IPA 内明文 MFi-v3 凭证暴露，改加密内嵌保护\n\n全界面 UI/UX 打磨\n\n防回弹与后台保活增强：消除实时更新与软重连的空窗、远距离高权威 NMEA 输出、平滑微漂移、后台活动授权守卫、扩充 gs-loc 防回弹规则\n\n6 种语言文案润色，画中画刷新浮层加设置导航提示。",
       "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
       "size": 6845016,
       "versions": [
@@ -409,7 +409,7 @@
           "date": "2026-12-10T12:30:22Z",
           "size": 6845016,
           "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
-          "localizedDescription": "新增反倒卖声明与免责说明\n修复 IPA 内明文 MFi-v3 凭证暴露，改加密内嵌保护\n全界面 UI/UX 打磨\n防回弹与后台保活增强：消除实时更新与软重连的空窗、远距离高权威 NMEA 输出、平滑微漂移、后台活动授权守卫、扩充 gs-loc 防回弹规则\n6 种语言文案润色，画中画刷新浮层加设置导航提示。"
+          "localizedDescription": "新增反倒卖声明与免责说明\n\n修复 IPA 内明文 MFi-v3 凭证暴露，改加密内嵌保护\n\n全界面 UI/UX 打磨\n\n防回弹与后台保活增强：消除实时更新与软重连的空窗、远距离高权威 NMEA 输出、平滑微漂移、后台活动授权守卫、扩充 gs-loc 防回弹规则\n\n6 种语言文案润色，画中画刷新浮层加设置导航提示。"
         }
       ]
     }
