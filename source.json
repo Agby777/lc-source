@@ -137,18 +137,18 @@
         "entitlements": [],
         "privacy": []
       },
-      "version": "3.10.3",
-      "versionDate": "2026-12-30T04:39:35Z",
-      "versionDescription": "HGhubX 3.10.3",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
-      "size": 21896695,
+      "version": "3.10.4",
+      "versionDate": "2026-12-30T12:02:29Z",
+      "versionDescription": "HGhubX 3.10.4",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+      "size": 21911095,
       "versions": [
         {
-          "version": "3.10.3",
-          "date": "2026-12-30T04:39:35Z",
-          "size": 21896695,
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
-          "localizedDescription": "HGhubX 3.10.3"
+          "version": "3.10.4",
+          "date": "2026-12-30T12:02:29Z",
+          "size": 21911095,
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+          "localizedDescription": "HGhubX 3.10.4"
         }
       ]
     },
