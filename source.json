@@ -354,6 +354,35 @@
           "localizedDescription": "AvPlay 2.3.4"
         }
       ]
+    },
+    {
+      "name": "JavDB",
+      "bundleIdentifier": "com.javdb6.com",
+      "developerName": "bdvajstudio",
+      "subtitle": "番号资料库",
+      "localizedDescription": "官方 GitHub Release 包。",
+      "iconURL": "https://github.com/bdvajstudio.png",
+      "tintColor": "E86A92",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "1.9.47",
+      "versionDate": "2026-12-28T07:55:00Z",
+      "versionDescription": "JavDB 1.9.47",
+      "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
+      "size": 14786667,
+      "versions": [
+        {
+          "version": "1.9.47",
+          "date": "2026-12-28T07:55:00Z",
+          "size": 14786667,
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
+          "localizedDescription": "JavDB 1.9.47"
+        }
+      ]
     }
   ],
   "news": []
