@@ -209,6 +209,122 @@
           "localizedDescription": "小果影视 2.0.6"
         }
       ]
+    },
+    {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami1314",
+      "subtitle": "电池健康分析",
+      "localizedDescription": "电池健康分析。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "E86A92",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "0.1.2",
+      "versionDate": "2026-12-16T08:41:42Z",
+      "versionDescription": "BattLab 0.1.2",
+      "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+      "size": 269082,
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-16T08:41:42Z",
+          "size": 269082,
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "localizedDescription": "BattLab 0.1.2"
+        }
+      ]
+    },
+    {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台内容客户端",
+      "localizedDescription": "跨平台内容客户端。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/twobirdsfly.png",
+      "tintColor": "E86A92",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "0.19.1",
+      "versionDate": "2026-12-29T12:39:21Z",
+      "versionDescription": "HentaiPark 0.19.1",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+      "size": 22183600,
+      "versions": [
+        {
+          "version": "0.19.1",
+          "date": "2026-12-29T12:39:21Z",
+          "size": 22183600,
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+          "localizedDescription": "HentaiPark 0.19.1"
+        }
+      ]
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "App Store IPA 下载",
+      "localizedDescription": "App Store IPA 下载。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/mengangs.png",
+      "tintColor": "E86A92",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "versionDescription": "iPadn 2.3.5",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "size": 50052300,
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "localizedDescription": "iPadn 2.3.5"
+        }
+      ]
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "微信实验开关",
+      "localizedDescription": "微信实验开关。官方 GitHub Release 包。",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "E86A92",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "version": "2.0.5",
+      "versionDate": "2026-12-16T08:43:20Z",
+      "versionDescription": "WCLab 2.0.5",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "size": 1152643,
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-16T08:43:20Z",
+          "size": 1152643,
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "localizedDescription": "WCLab 2.0.5"
+        }
+      ]
     }
   ],
   "news": []
